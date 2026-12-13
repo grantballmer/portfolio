@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-13T18:54:48.584Z",
+        "reason": "Fixed nav is white over the cobalt hero; turns ink-on-paper via .is-solid once scrolled. Detector reads it against body paper."
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "css/site.css"
+        ],
+        "createdAt": "2026-12-13T19:04:08.242Z",
+        "reason": "User asked for darker, moodier blues; one soft light pool behind the hero portrait is the mood lighting, not a decorative halo."
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-13T19:04:16.451Z",
+        "reason": "User asked for darker, moodier blues; one soft light pool behind the hero portrait is intentional mood lighting."
+      }
+    ]
+  }
+}

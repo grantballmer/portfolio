@@ -3,478 +3,362 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Grant's Portfolio</title>
-    <link
-      href="https://fonts.googleapis.com/css?family=Montserrat"
-      rel="stylesheet"
+    <title>Grant Ballmer · Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Grant Ballmer is a full stack developer who builds fast, hand-crafted web applications from interface to database."
     />
-    <link rel="stylesheet" href="./css/styles.min.css" />
+    <meta name="theme-color" content="#060c1d" />
+    <link rel="icon" href="./assets/icons/logo.png" />
+    <link
+      rel="preload"
+      href="./assets/fonts/anton-400-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="./css/site.css" />
   </head>
   <body>
-    <nav>
-      <a href="#" class="logo nav-link">
-        <p>GB</p>
-        <div class="logo__rotate"></div>
+    <a class="skip" href="#work">Skip to projects</a>
+
+    <header class="nav" data-nav>
+      <a href="#top" class="nav__logo" aria-label="Grant Ballmer, back to top">GB</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="pill pill--accent nav__cta" href="https://github.com/grantballmer" target="_blank" rel="noopener noreferrer">
+        GitHub
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
       </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+        <span class="sr-only">Open menu</span>
+        <span></span><span></span>
+      </button>
+    </header>
 
-      <div class="nav-items">
-        <a href="#" class="nav-link">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </div>
-
-      <div class="nav-menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-    </nav>
-
-    <div class="side-nav">
-      <div class="cancel">&#215;</div>
-      <div class="side-nav__items">
-        <a href="#" class="nav-link side-nav__link side-nav__home active"
-          >Home</a
-        >
-        <a href="#about" class="nav-link side-nav__link side-nav__about"
-          >About</a
-        >
-        <a href="#projects" class="nav-link side-nav__link side-nav__projects"
-          >Projects</a
-        >
-        <a href="#contact" class="nav-link side-nav__link side-nav__contact"
-          >Contact</a
-        >
-      </div>
-      <hr />
-
-      <p>Toledo based front-end web developer.</p>
-
-      <a
-        href="https://github.com/grantballmer"
-        target="_blank"
-        class="side-nav__icons"
-      >
-        <img src="./assets/icons/github.svg" alt="github logo" />
-      </a>
+    <div class="menu" id="menu" data-menu hidden>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/grantballmer" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
 
-    <div class="container">
-      <section class="hero">
-        <div class="hero-image"></div>
-        <div class="hero-header">
-          <h1 class="hero-header__first">
-            Hello, I'm <span>Grant Ballmer</span>.
-          </h1>
-          <h1 class="hero-header__second">I'm a front-end web developer.</h1>
-        </div>
-      </section>
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-name">
+        <div class="hero__stage">
+        <h1 class="hero__name" id="hero-name">
+          <span class="line"><span>Grant</span></span>
+          <span class="line line--2"><span>Ballmer</span></span>
+        </h1>
 
-      <section class="about" id="about">
-        <div class="about__image">
-          <img src="./assets/images/portrait2.jpg" alt="portrait" />
+        <!-- TODO(Grant): a transparent-background cut-out photo (PNG, ~1200px tall) will look even better here -->
+        <figure class="hero__photo" data-tilt>
+          <img
+            src="./assets/images/portrait2.jpg"
+            alt="Grant Ballmer smiling in front of a brick wall"
+            width="600"
+            height="614"
+          />
+        </figure>
+
+        <div class="hero__chips">
+        <div class="chip chip--role">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5" /></svg>
+          Full stack developer
+        </div>
+        <div class="chip chip--place">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11Z" /><circle cx="12" cy="10" r="2.5" /></svg>
+          Denver, CO
+        </div>
+        <div class="chip chip--open">
+          React · TypeScript · .NET
+        </div>
+        </div>
         </div>
 
-        <div class="about__details">
+        <div class="hero__intro">
           <p>
-            I'm a front-end web developer based out of Toledo, Ohio. As a
-            developer I strive for fast, clean, and easy-to-use sites and
-            applications through the usage of best practices and responsive
-            design.
+            I design and build web applications end to end: the interface
+            people touch, the API behind it, and the data underneath.
           </p>
+          <div class="hero__actions">
+            <a class="pill pill--accent pill--lg" href="#contact">
+              Say hello
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+            </a>
+            <a class="pill pill--ghost pill--lg" href="#work">See the work</a>
+          </div>
+        </div>
+      </section>
 
-          <p>
-            My love for web development comes from the problem-solving skills
-            needed to overcome the challenges in logic and reasoning.
+      <!-- ABOUT -->
+      <section class="about" id="about" aria-labelledby="about-title">
+        <h2 class="display about__title" id="about-title" data-reveal>
+          The whole stack,<br />start to finish.
+        </h2>
+        <div class="about__body">
+          <figure class="about__photo" data-reveal>
+            <img
+              src="./assets/images/portrait.jpg"
+              alt="Portrait of Grant Ballmer"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </figure>
+          <div class="about__text" data-reveal>
+            <p class="lead">
+              I'm a full stack developer based in Denver. I build fast,
+              clean, easy-to-use applications, and I care about the whole
+              path a request takes, from the button someone clicks to the
+              record it writes.
+            </p>
+            <p>
+              I started on the front end, building WordPress and Craft CMS
+              sites for agencies and small businesses, and grew into the server
+              and data side of the stack. What keeps me hooked is the problem-solving: untangling
+              the logic until the hard thing feels simple to the person using it.
+            </p>
+            <p>
+              Today I work on a global payroll and remittance platform that
+              moves money across borders for cruise ship crew members. There
+              I led the move from a legacy .NET MVC front end to React, along
+              with the .NET Core APIs that support it.
+            </p>
+            <div class="about__links">
+              <a class="link" href="https://github.com/grantballmer" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="brand"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z" /></svg>
+                GitHub
+              </a>
+              <a class="link" href="https://www.linkedin.com/in/grantballmer/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="brand"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" /></svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WORK -->
+      <section class="work" id="work" aria-labelledby="work-title">
+        <div class="work__head">
+          <h2 class="display" id="work-title" data-reveal>Selected work</h2>
+          <p data-reveal>
+            Four projects, from a React and Firebase app to a client site with a
+            content editor. Every one is live.
           </p>
         </div>
+
+        <!-- TODO(Grant): add newer full stack projects by copying one <article class="project"> block -->
+        <article class="project" data-reveal>
+          <a class="project__shot" href="https://grantballmer.github.io/taste-clone/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="./assets/images/taste.io-mockup.png" alt="" width="500" height="309" loading="lazy" />
+          </a>
+          <div class="project__info">
+            <h3 class="project__title">Taste.io Clone</h3>
+            <p>
+              Find movies, rate them, and keep a watchlist. React and Redux keep
+              navigation instant on the front end; Firebase handles sign-in and
+              stores each user's watchlist, preferences, and recommendations.
+            </p>
+            <ul class="tags">
+              <li>React</li><li>Redux</li><li>Firebase Auth</li><li>Firestore</li><li>Sass</li>
+            </ul>
+            <a class="pill pill--accent" href="https://grantballmer.github.io/taste-clone/" target="_blank" rel="noopener noreferrer">
+              Visit Taste.io Clone
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="project project--flip" data-reveal>
+          <a class="project__shot" href="https://unruffled-easley-f88b5b.netlify.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="./assets/images/purchase-mockup.png" alt="" width="550" height="340" loading="lazy" />
+          </a>
+          <div class="project__info">
+            <h3 class="project__title">Purchase Productions</h3>
+            <p>
+              Band management, booking, design, and photography out of
+              Muskegon, Michigan. Built with Gatsby and React for speed, with
+              Netlify CMS so approved users can edit and publish content
+              themselves.
+            </p>
+            <ul class="tags">
+              <li>React</li><li>Gatsby</li><li>Netlify CMS</li><li>Sass</li>
+            </ul>
+            <a class="pill pill--accent" href="https://unruffled-easley-f88b5b.netlify.com/" target="_blank" rel="noopener noreferrer">
+              Visit Purchase Productions
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="project" data-reveal>
+          <a class="project__shot" href="https://grantballmer.github.io/old-sailor/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="./assets/images/old-sailor-mockup.png" alt="" width="500" height="310" loading="lazy" />
+          </a>
+          <div class="project__info">
+            <h3 class="project__title">The Old Sailor Ale Works</h3>
+            <p>
+              A bar and brewery site inspired by Coop Ale Works. The Google Maps
+              Distance Matrix API shows visitors the nearest places pouring each
+              beer. Responsive from phone to desktop.
+            </p>
+            <ul class="tags">
+              <li>JavaScript</li><li>Google Maps API</li><li>Browserify</li><li>Slick</li><li>Sass</li>
+            </ul>
+            <a class="pill pill--accent" href="https://grantballmer.github.io/old-sailor/" target="_blank" rel="noopener noreferrer">
+              Visit The Old Sailor
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="project project--flip" data-reveal>
+          <a class="project__shot" href="https://grantballmerphotography.com" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="./assets/images/photography-mockup.png" alt="" width="500" height="308" loading="lazy" />
+          </a>
+          <div class="project__info">
+            <h3 class="project__title">Personal Photography</h3>
+            <p>
+              Photos from my travels, explored through an interactive Leaflet
+              map with gallery thumbnails pinned where they were taken, and a
+              Slick-powered film-strip slider for browsing each set.
+            </p>
+            <ul class="tags">
+              <li>JavaScript</li><li>Leaflet</li><li>Slick</li><li>Sass</li>
+            </ul>
+            <a class="pill pill--accent" href="https://grantballmerphotography.com" target="_blank" rel="noopener noreferrer">
+              Visit the photography site
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+            </a>
+          </div>
+        </article>
       </section>
 
-      <section class="projects" id="projects">
-        <!-- Start of Taste.io clone project -->
-        <div class="project">
-          <div class="project__top">
-            <div class="project__desc">
-              <a
-                href="https://grantballmer.github.io/taste-clone/"
-                target="_blank"
-                class="project__desc--title"
-              >
-                Taste.io Clone
-              </a>
-              <div class="project__desc--details">
-                <p>
-                  Web app that allows users to find movies, track preferences,
-                  and keep a list of movies to watch.
-                </p>
-
-                <p>
-                  The app uses React with Redux on the front-end for quick page
-                  navigation. Firebase is utilized on the back-end for login
-                  authentication and to store users watchlist, movie
-                  preferences, and recommendations
-                </p>
-              </div>
-              <div class="project__desc--mobile">
-                <p>Movie tracking and preferences React app.</p>
-              </div>
-              <!-- empty div for justify-between spacing -->
-              <div></div>
+      <!-- EXPERIENCE -->
+      <section class="experience" id="experience" aria-labelledby="exp-title">
+        <h2 class="display" id="exp-title" data-reveal>Experience</h2>
+        <ol class="timeline">
+          <li class="role" data-reveal>
+            <span class="role__when">2021 – Present</span>
+            <div>
+              <h3 class="role__title">Full Stack Developer</h3>
+              <p class="role__org">Brightwell Payments</p>
             </div>
-
-            <div class="project__image">
-              <img
-                src="./assets/images/taste.io-mockup.png"
-                alt="taste.io responsive design"
-              />
+            <p class="role__what">
+              Build and maintain a global payroll and remittance platform for
+              cruise ship crew members. Led the migration of a legacy .NET MVC
+              front end to React, with the .NET Core APIs to decouple it. Built
+              a reusable React component library and shipped cash pickup,
+              card-to-card and bank transfer features through third-party
+              integrations, backed by Jest and Playwright tests.
+            </p>
+          </li>
+          <li class="role" data-reveal>
+            <span class="role__when">2019 – 2021</span>
+            <div>
+              <h3 class="role__title">Web Developer</h3>
+              <p class="role__org">Madhouse Creative</p>
             </div>
+            <p class="role__what">
+              Designed and built custom Craft CMS and WordPress templates and
+              plugins, including authentication, authorization, CRUD and
+              pagination through the Craft CMS API and Twig.
+            </p>
+          </li>
+          <li class="role" data-reveal>
+            <span class="role__when">2019</span>
+            <div>
+              <h3 class="role__title">Web Developer</h3>
+              <p class="role__org">COACT Associates</p>
+            </div>
+            <p class="role__what">
+              Built and maintained responsive WordPress sites for small
+              business clients, tuning performance and fixing bugs.
+            </p>
+          </li>
+          <li class="role" data-reveal>
+            <span class="role__when">2008 – 2013</span>
+            <div>
+              <h3 class="role__title">BA Economics, BS Psychology</h3>
+              <p class="role__org">Michigan State University</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="toolbox" data-reveal>
+          <div>
+            <h3>Front end</h3>
+            <p>React, TypeScript, JavaScript (ES6+), Redux, HTML, CSS/Sass</p>
           </div>
-
-          <div class="project__bottom">
-            <div class="build-tools">
-              <div class="build-tools__item">
-                <img src="./assets/icons/react.svg" alt="react logo" />
-              </div>
-              <div class="build-tools__item">
-                <img src="./assets/icons/redux.svg" alt="redux logo" />
-              </div>
-              <div class="build-tools__item">
-                <img src="./assets/icons/firebase.svg" alt="firebase logo" />
-              </div>
-              <div class="build-tools__item">
-                <img src="./assets/icons/sass.svg" alt="sass logo" />
-              </div>
-            </div>
-
-            <a
-              href="https://grantballmer.github.io/taste-clone/"
-              target="_blank"
-              class=" btn project__btn"
-            >
-              Go to site
-            </a>
+          <div>
+            <h3>Back end &amp; data</h3>
+            <p>.NET Core, C#, REST APIs, Firebase, Firestore</p>
           </div>
-        </div>
-
-        <!-- Start of Purchase Productions project -->
-        <div class="project">
-          <div class="project__top">
-            <div class="project__desc">
-              <a
-                href="https://unruffled-easley-f88b5b.netlify.com/"
-                target="_blank"
-                class="project__desc--title"
-              >
-                Purchase Productions
-              </a>
-              <div class="project__desc--details">
-                <p>
-                  Purchase Productions LLC. provides band management, booking,
-                  design, and photography; based out of Muskegon, Michigan. The
-                  site uses GatsbyJS and React to make for a pleasant and speedy
-                  user experience. Netlify CMS allows approved users to edit and
-                  upload content to the site.
-                </p>
-              </div>
-              <div class="project__desc--mobile">
-                <p>
-                  Band management, booking, design, and photography site.
-                </p>
-              </div>
-              <!-- empty div for justify-between spacing -->
-              <div></div>
-            </div>
-
-            <div class="project__image">
-              <img
-                src="./assets/images/purchase-mockup.png"
-                alt="responsive design"
-              />
-            </div>
-          </div>
-
-          <div class="project__bottom">
-            <div class="build-tools">
-              <div class="build-tools__item">
-                <img src="./assets/icons/react.svg" alt="react logo" />
-              </div>
-              <div class="build-tools__item">
-                <img src="./assets/icons/gatsbyjs.svg" alt="gatsby logo" />
-              </div>
-
-              <div class="build-tools__item">
-                <img
-                  src="./assets/icons/netlify-cms.svg"
-                  alt="netlify cms logo"
-                />
-              </div>
-              <div class="build-tools__item">
-                <img src="./assets/icons/sass.svg" alt="sass logo" />
-              </div>
-            </div>
-
-            <a
-              href="https://unruffled-easley-f88b5b.netlify.com/"
-              target="_blank"
-              class=" btn project__btn"
-            >
-              Go to site
-            </a>
-          </div>
-        </div>
-
-        <!-- Start of Manhattans restaurant project -->
-        <div class="project">
-          <div class="project__top">
-            <div class="project__desc">
-              <a
-                href="https://grantballmer.github.io/old-sailor/"
-                target="_blank"
-                class="project__desc--title"
-              >
-                The Old Sailor Ale Works
-              </a>
-              <div class="project__desc--details">
-                <p>
-                  Bar/Brewery site inspired by Coop Ale Works' web design.
-                  Utilizing the Google Maps Matrix API, users can locate where
-                  the beers are being sold at local establishments. Responsive
-                  design for mobile, tablet, and desktop users.
-                </p>
-              </div>
-              <div class="project__desc--mobile">
-                <p>Brewery Website inspired by Coop Ale Works.</p>
-              </div>
-              <!-- empty div for justify-between spacing -->
-              <div></div>
-            </div>
-
-            <div class="project__image">
-              <img
-                src="./assets/images/old-sailor-mockup.png"
-                alt="responsive design"
-              />
-            </div>
-          </div>
-
-          <div class="project__bottom">
-            <div class="build-tools">
-              <div class="build-tools__item">
-                <img
-                  src="./assets/icons/javascript.svg"
-                  alt="javascript logo"
-                />
-              </div>
-
-              <div class="build-tools__item">
-                <img
-                  src="./assets/icons/browserify.svg"
-                  alt="browserify logo"
-                />
-              </div>
-
-              <div class="build-tools__item">
-                <img src="./assets/icons/slick.gif" alt="slick slider logo" />
-              </div>
-
-              <div class="build-tools__item">
-                <img src="./assets/icons/sass.svg" alt="sass logo" />
-              </div>
-            </div>
-
-            <a
-              href="https://grantballmer.github.io/old-sailor/"
-              target="_blank"
-              class=" btn project__btn"
-            >
-              Go to site
-            </a>
-          </div>
-        </div>
-
-        <!-- Start of Potography Project -->
-        <div class="project">
-          <div class="project__top">
-            <div class="project__desc">
-              <a
-                href="https://grantballmerphotography.com"
-                target="_blank"
-                class="project__desc--title"
-              >
-                Personal Photography Site
-              </a>
-              <div class="project__desc--details">
-                <p>
-                  My personal photography site to host photos from my travels.
-                  Leaflet allows for an interactive map to scroll around and
-                  view thumbnails of the galleries. Slick slider made for a
-                  visually appealing slider and easy-to-use film-strip guide.
-                </p>
-              </div>
-              <div class="project__desc--mobile">
-                <p>
-                  Site to display photos from my travels.
-                </p>
-              </div>
-              <!-- empty div for justify-between spacing -->
-              <div></div>
-            </div>
-
-            <div class="project__image">
-              <img
-                src="./assets/images/photography-mockup.png"
-                alt="responsive design"
-              />
-            </div>
-          </div>
-
-          <div class="project__bottom">
-            <div class="build-tools">
-              <div class="build-tools__item">
-                <img
-                  src="./assets/icons/javascript.svg"
-                  alt="javascript logo"
-                />
-              </div>
-              <div class="build-tools__item">
-                <img src="./assets/icons/leaflet.svg" alt="leaflet logo" />
-              </div>
-
-              <div class="build-tools__item">
-                <img src="./assets/icons/slick.gif" alt="slick slider logo" />
-              </div>
-
-              <div class="build-tools__item">
-                <img src="./assets/icons/sass.svg" alt="sass logo" />
-              </div>
-            </div>
-
-            <a
-              href="https://grantballmerphotography.com"
-              target="_blank"
-              class=" btn project__btn"
-            >
-              Go to site
-            </a>
+          <div>
+            <h3>Testing &amp; tools</h3>
+            <p>Jest, Playwright, Git, Webpack</p>
           </div>
         </div>
       </section>
 
-      <section class="contact">
-        <div class="form-outer-box">
-          <div class="form-container">
-            <h1>Get in touch</h1>
-            <form
-              action="https://formspree.io/grant.a.ballmer@gmail.com"
-              method="POST"
-            >
-              <input type="text" name="name" placeholder="Name" />
-              <input type="email" name="email" placeholder="Email" />
-              <textarea name="message" placeholder="Message"></textarea>
-              <div class="submit-container">
-                <input type="submit" value="Send Message" />
-              </div>
-            </form>
-          </div>
-          <div class="form-info">
-            <h1>Contact Info</h1>
-            <div class="form-info__body">
-              <div class="info-item">
-                <div class="info-item__icon">
-                  <img src="./assets/icons/email.svg" alt="email icon" />
-                </div>
-                <a
-                  href="mailto:grant.a.ballmer@gmail.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >grant.a.ballmer@gmail.com</a
-                >
-              </div>
+      <!-- CONTACT -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 class="contact__title" id="contact-title">
+          <span>Want to chat?</span>
+          <span class="contact__title-2">Say hello.</span>
+        </h2>
 
-              <div class="info-item">
-                <div class="info-item__icon">
-                  <img src="./assets/icons/phone.svg" alt="phone icon" />
-                </div>
-                <a
-                  href="tel:1-419-356-2039"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >419-356-2039</a
-                >
-              </div>
-
-              <div class="info-item">
-                <div class="info-item__icon">
-                  <img src="./assets/icons/github.svg" alt="github icon" />
-                </div>
-                <a
-                  href="https://github.com/grantballmer"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Github Profile</a
-                >
-              </div>
-            </div>
+        <div class="contact__grid">
+          <div class="contact__direct">
+            <p>
+              A question about a project, or just want to talk code? Email is
+              the fastest way to reach me.
+            </p>
+            <a class="contact__email" href="mailto:grant.a.ballmer@gmail.com">grant.a.ballmer@gmail.com</a>
+            <ul class="contact__list">
+              <li><a class="link" href="https://github.com/grantballmer" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a class="link" href="https://www.linkedin.com/in/grantballmer/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
           </div>
+
+          <form class="form" action="https://formspree.io/grant.a.ballmer@gmail.com" method="POST" data-form>
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <input type="text" name="_gotcha" class="extra" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <button class="pill pill--accent pill--lg" type="submit">
+              Send message
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" /></svg>
+            </button>
+            <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+          </form>
         </div>
       </section>
+    </main>
 
-      <!-- <section class="contact" id="contact">
-        <div class="contact-box">
-          <div class="personal-details">
-            <h2>Contact Info</h2>
-            <div class="social-media">
-              <a
-                href="mailto:grant.a.ballmer@gmail.com"
-                class="social-media__item"
-              >
-                <img src="./assets/icons/email.svg" alt="email icon" />
-                <p>grant.a.ballmer@gmail.com</p>
-              </a>
-              <a
-                href="tel:1-419-356-2039"
-                class="social-media__item social-media__item--center"
-              >
-                <img src="./assets/icons/phone.svg" alt="phone icon" />
-                <p>419-356-2039</p>
-              </a>
-              <a
-                href="https://github.com/grantballmer"
-                target="_blank"
-                class="social-media__item"
-              >
-                <img src="./assets/icons/github.svg" alt="github icon" />
-                <p>Github profile</p>
-              </a>
-            </div>
-          </div>
-          <div class="form-container">
-            <h1>Get in touch</h1>
-            <form
-              action="https://formspree.io/grant.a.ballmer@gmail.com"
-              method="POST"
-            >
-              <input type="text" name="name" placeholder="Name" />
-              <input type="email" name="email" placeholder="Email" />
-              <textarea placeholder="Message" name="message"></textarea>
-              <input
-                type="text"
-                name="names"
-                class="extra"
-                placeholder="Don't type here"
-                style="display: none"
-              />
-              <input
-                type="submit"
-                value="Submit Message"
-                class="btn contact-btn"
-              />
-            </form>
-          </div>
-        </div>
-      </section> -->
-    </div>
-    <script type="text/javascript" src="./scripts/bundle.js"></script>
+    <footer class="footer">
+      <span>© <span data-year>2026</span> Grant Ballmer</span>
+      <span>Hand-coded HTML, CSS &amp; JavaScript</span>
+      <a href="#top" class="link">Back to top</a>
+    </footer>
+
+    <script src="./scripts/site.js" defer></script>
   </body>
 </html>

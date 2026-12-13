@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T19:06:44.851513+00:00",
+  "title": "Design System: Grant Ballmer Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "night-deep": {
+        "role": "neutral",
+        "displayName": "Night Deep",
+        "canonical": "#060c1d",
+        "cssVar": "--bg-deep",
+        "tonalRamp": [
+          "#090b10",
+          "#21252e",
+          "#3c4250",
+          "#586175",
+          "#798297",
+          "#9da5b6",
+          "#c4c9d5",
+          "#ebeef6"
+        ]
+      },
+      "midnight": {
+        "role": "neutral",
+        "displayName": "Midnight",
+        "canonical": "#0b1530",
+        "cssVar": "--paper",
+        "tonalRamp": [
+          "#080b12",
+          "#1f2532",
+          "#384257",
+          "#54617e",
+          "#7482a1",
+          "#9aa5be",
+          "#c1c9db",
+          "#eaeef9"
+        ]
+      },
+      "midnight-raised": {
+        "role": "neutral",
+        "displayName": "Midnight Raised",
+        "canonical": "#122148",
+        "cssVar": "--bg-raised",
+        "tonalRamp": [
+          "#070b14",
+          "#1d2537",
+          "#35415e",
+          "#4f6088",
+          "#6f82ac",
+          "#96a5c7",
+          "#bec9e2",
+          "#e8effd"
+        ]
+      },
+      "field-navy": {
+        "role": "neutral",
+        "displayName": "Field Navy",
+        "canonical": "#0d1f4d",
+        "cssVar": "--field",
+        "tonalRamp": [
+          "#060b15",
+          "#1b253a",
+          "#324163",
+          "#4b608f",
+          "#6b82b2",
+          "#92a5cc",
+          "#bcc9e6",
+          "#e7effe"
+        ]
+      },
+      "lake": {
+        "role": "neutral",
+        "displayName": "Lake",
+        "canonical": "#10275a",
+        "cssVar": "--lake",
+        "tonalRamp": [
+          "#060b16",
+          "#19253c",
+          "#2f4165",
+          "#476092",
+          "#6782b7",
+          "#8fa5cf",
+          "#bacae8",
+          "#e7effd"
+        ]
+      },
+      "light-pool": {
+        "role": "neutral",
+        "displayName": "Light Pool",
+        "canonical": "#17306a",
+        "note": "Literal in css/site.css; no custom property.",
+        "tonalRamp": [
+          "#060b17",
+          "#18243e",
+          "#2e4169",
+          "#456097",
+          "#6581bc",
+          "#8ea5d4",
+          "#b8caeb",
+          "#e6efff"
+        ]
+      },
+      "plate-navy": {
+        "role": "neutral",
+        "displayName": "Plate Navy",
+        "canonical": "#1b3470",
+        "note": "Literal in css/site.css; no custom property.",
+        "tonalRamp": [
+          "#060b18",
+          "#18243e",
+          "#2e416a",
+          "#455f98",
+          "#6581bd",
+          "#8ea5d5",
+          "#b8c9ec",
+          "#e7effe"
+        ]
+      },
+      "plate-blue": {
+        "role": "neutral",
+        "displayName": "Plate Blue",
+        "canonical": "#22417f",
+        "note": "Literal in css/site.css; no custom property.",
+        "tonalRamp": [
+          "#050b18",
+          "#17243f",
+          "#2b416b",
+          "#42609a",
+          "#6282be",
+          "#8ba5d6",
+          "#b7caed",
+          "#e7effe"
+        ]
+      },
+      "periwinkle": {
+        "role": "primary",
+        "displayName": "Periwinkle",
+        "canonical": "#9fc0ff",
+        "cssVar": "--accent",
+        "tonalRamp": [
+          "#060b16",
+          "#19253c",
+          "#2f4165",
+          "#476093",
+          "#6782b7",
+          "#8fa5d0",
+          "#b9cae8",
+          "#e7effd"
+        ]
+      },
+      "periwinkle-pale": {
+        "role": "primary",
+        "displayName": "Periwinkle Pale",
+        "canonical": "#cfdeff",
+        "cssVar": "--accent-strong",
+        "tonalRamp": [
+          "#090b11",
+          "#202531",
+          "#3a4254",
+          "#56617a",
+          "#76829d",
+          "#9ba5bb",
+          "#c2c9d9",
+          "#eaeef8"
+        ]
+      },
+      "on-accent": {
+        "role": "primary",
+        "displayName": "On Accent",
+        "canonical": "#06102a",
+        "cssVar": "--on-accent",
+        "tonalRamp": [
+          "#080b12",
+          "#1f2532",
+          "#384257",
+          "#53617e",
+          "#7482a1",
+          "#99a5be",
+          "#c1c9db",
+          "#e9eff9"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#e8eef9",
+        "cssVar": "--ink",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232529",
+          "#3f4248",
+          "#5d616a",
+          "#7e828b",
+          "#a1a5ac",
+          "#c6c9ce",
+          "#edeef1"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "#9fb2d3",
+        "cssVar": "--ink-soft",
+        "tonalRamp": [
+          "#080b11",
+          "#1e2531",
+          "#374255",
+          "#53627c",
+          "#73839f",
+          "#99a6bc",
+          "#c0cada",
+          "#e9eff8"
+        ]
+      },
+      "ink-mist": {
+        "role": "neutral",
+        "displayName": "Ink Mist",
+        "canonical": "#b4c4e4",
+        "cssVar": "--on-cobalt-soft",
+        "tonalRamp": [
+          "#080b11",
+          "#1f2531",
+          "#394254",
+          "#55617a",
+          "#75839d",
+          "#9ba5bb",
+          "#c2c9d9",
+          "#eaeff8"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "cssVar": "--white",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#22355f",
+        "cssVar": "--rule",
+        "tonalRamp": [
+          "#070b14",
+          "#1c2537",
+          "#33425f",
+          "#4d6189",
+          "#6d82ad",
+          "#94a5c8",
+          "#bdc9e2",
+          "#e7effd"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Rule Strong",
+        "canonical": "#3b5590",
+        "cssVar": "--rule-strong",
+        "tonalRamp": [
+          "#060b17",
+          "#19243d",
+          "#2f4167",
+          "#476095",
+          "#6781b9",
+          "#8fa5d2",
+          "#bac9ea",
+          "#e7effe"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Error",
+        "canonical": "#ff8f87",
+        "cssVar": "--error",
+        "tonalRamp": [
+          "#180504",
+          "#3f1614",
+          "#6b2a27",
+          "#9b403c",
+          "#c1625c",
+          "#da8e87",
+          "#f1b9b4",
+          "#ffe9e6"
+        ]
+      },
+      "status-green": {
+        "role": "neutral",
+        "displayName": "Status Green",
+        "canonical": "#16a34a",
+        "note": "Literal in css/site.css; no custom property.",
+        "tonalRamp": [
+          "#001003",
+          "#012e0f",
+          "#025020",
+          "#037532",
+          "#299a4c",
+          "#6db97c",
+          "#a4d9ad",
+          "#daf8de"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-hero": {
+        "displayName": "Display Hero",
+        "purpose": "The two-line hero name only."
+      },
+      "display-hero-mobile": {
+        "displayName": "Display Hero Mobile",
+        "purpose": "The hero name under 960px."
+      },
+      "display-closing": {
+        "displayName": "Display Closing",
+        "purpose": "The contact headline."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Section titles."
+      },
+      "menu": {
+        "displayName": "Menu",
+        "purpose": "Mobile menu links."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Project titles."
+      },
+      "band": {
+        "displayName": "Band",
+        "purpose": "Stack band entries and the contact email."
+      },
+      "title-display": {
+        "displayName": "Title Display",
+        "purpose": "Toolbox column heads and the GB monogram (1.6rem)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Timeline role titles."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "First about paragraph."
+      },
+      "intro": {
+        "displayName": "Intro",
+        "purpose": "Hero intro copy."
+      },
+      "aside-lg": {
+        "displayName": "Aside Lg",
+        "purpose": "Contact direct paragraph."
+      },
+      "aside": {
+        "displayName": "Aside",
+        "purpose": "Work section intro."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text."
+      },
+      "label-lg": {
+        "displayName": "Label Lg",
+        "purpose": "Large pills."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Pills, chips, footer size."
+      },
+      "label-form": {
+        "displayName": "Label Form",
+        "purpose": "Form labels."
+      },
+      "label-sm": {
+        "displayName": "Label Sm",
+        "purpose": "Tech tags and mobile hero chips."
+      }
+    },
+    "shadows": [
+      {
+        "name": "portrait-print",
+        "value": "0 30px 60px -20px rgba(0,0,0,0.55), 0 0 0 6px #e8eef9",
+        "purpose": "Hero portrait with its 6px ink print border."
+      },
+      {
+        "name": "mockup-print",
+        "value": "0 40px 80px -40px rgba(0,0,0,0.7)",
+        "purpose": "Project plates on the field."
+      },
+      {
+        "name": "mockup-print-hover",
+        "value": "0 50px 90px -40px rgba(0,0,0,0.85)",
+        "purpose": "Project plate hover."
+      },
+      {
+        "name": "paper-print",
+        "value": "0 24px 50px -24px rgba(0,0,0,0.45)",
+        "purpose": "About portrait."
+      },
+      {
+        "name": "form-card",
+        "value": "0 30px 60px -30px rgba(0,0,0,0.4)",
+        "purpose": "Night-deep form card on the lake field."
+      },
+      {
+        "name": "sticker",
+        "value": "0 14px 30px -12px rgba(0,0,0,0.5)",
+        "purpose": "Hero chips."
+      },
+      {
+        "name": "pill-lift",
+        "value": "0 10px 24px -10px rgba(0,0,0,0.45)",
+        "purpose": "Accent pill hover."
+      },
+      {
+        "name": "nav-hairline",
+        "value": "0 1px 0 #22355f",
+        "purpose": "Solid nav bottom edge, with 12px backdrop blur over 88% night deep."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing curve for every transition and entrance (--ease-out)."
+      },
+      {
+        "name": "hover-fast",
+        "value": "0.2s",
+        "purpose": "Color and underline changes."
+      },
+      {
+        "name": "hover-lift",
+        "value": "0.35s",
+        "purpose": "Pill lift, nav underline wipe, icon nudge."
+      },
+      {
+        "name": "frame-lift",
+        "value": "0.6s",
+        "purpose": "Project shot lift, portrait tilt."
+      },
+      {
+        "name": "hero-rise",
+        "value": "1.1s",
+        "purpose": "Name lines rise from clipped rows; line 2 delayed 0.12s; portrait drops (1s, 0.45s delay, blur 8px to 0); chips pop from scale 0.6 at 0.85/0.95/1.05s; intro fades at 0.7s."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity 0.9s, transform 1.1s, clip-path 1.1s",
+        "purpose": "Scroll reveal from translateY(40px) and inset(0 0 12% 0); armed only for elements below the fold."
+      },
+      {
+        "name": "marquee",
+        "value": "38s linear infinite",
+        "purpose": "Stack band; stops under reduced motion."
+      },
+      {
+        "name": "tilt",
+        "value": "rotateY x*16deg, rotateX y*-12deg",
+        "purpose": "Hero portrait follows a fine pointer; off under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "collapse",
+        "value": "960px",
+        "purpose": "max-width: single column, toggle menu, portrait in flow."
+      },
+      {
+        "name": "content-max",
+        "value": "1400px"
+      }
+    ],
+    "gradients": [
+      {
+        "name": "hero-light-pool",
+        "value": "radial-gradient(ellipse 60% 70% at 72% 32%, #17306a 0%, transparent 70%), #060c1d",
+        "purpose": "The hero field's single soft navy pool."
+      },
+      {
+        "name": "hero-halftone",
+        "value": "radial-gradient(rgba(159,192,255,0.08) 1px, transparent 1.4px) / 14px 14px, masked linear-gradient(180deg, #000 0%, transparent 75%)",
+        "purpose": "Print-dot texture on the hero."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Accent Pill",
+      "kind": "button",
+      "refersTo": "pill-accent",
+      "description": "Every primary action, including the form submit.",
+      "html": "<div class=\"ds-field\"><a class=\"ds-pill ds-pill--accent\" href=\"#\">Hire me <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7M8 7h9v9\"/></svg></a> <button class=\"ds-pill ds-pill--accent ds-pill--lg\">Send message <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14m0 0-6-6m6 6-6 6\"/></svg></button></div>",
+      "css": ":host{--bg-deep:#060c1d;--paper:#0b1530;--bg-raised:#122148;--field:#0d1f4d;--lake:#10275a;--accent:#9fc0ff;--accent-strong:#cfdeff;--on-accent:#06102a;--white:#fff;--ink:#e8eef9;--ink-soft:#9fb2d3;--on-cobalt-soft:#b4c4e4;--rule:#22355f;--rule-strong:#3b5590;--error:#ff8f87;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-field{background:var(--bg-deep);padding:2rem;display:flex;gap:1rem;flex-wrap:wrap;align-items:center;} .ds-pill{display:inline-flex;align-items:center;gap:.6em;padding:.7em 1.25em;border-radius:999px;font:700 .95rem/1 'Archivo',system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .35s var(--ease-out),background-color .2s,color .2s,box-shadow .35s var(--ease-out);} .ds-pill svg{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s var(--ease-out);} .ds-pill:focus-visible{outline:3px solid var(--accent);outline-offset:3px;} .ds-pill--accent{background:var(--accent);color:var(--on-accent);} .ds-pill--accent:hover{background:var(--accent-strong);transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(0,0,0,.45);} .ds-pill--accent:hover svg{transform:translate(2px,-2px);} .ds-pill--accent:active{transform:none;} .ds-pill--accent[disabled]{opacity:.6;cursor:progress;} .ds-pill--lg{padding:1em 1.6em;font-size:1.05rem;}"
+    },
+    {
+      "name": "Ghost Pill",
+      "kind": "button",
+      "refersTo": "pill-ghost",
+      "description": "Secondary action on the hero.",
+      "html": "<div class=\"ds-field\"><a class=\"ds-pill ds-pill--ghost\" href=\"#\">See the work</a></div>",
+      "css": ":host{--bg-deep:#060c1d;--paper:#0b1530;--bg-raised:#122148;--field:#0d1f4d;--lake:#10275a;--accent:#9fc0ff;--accent-strong:#cfdeff;--on-accent:#06102a;--white:#fff;--ink:#e8eef9;--ink-soft:#9fb2d3;--on-cobalt-soft:#b4c4e4;--rule:#22355f;--rule-strong:#3b5590;--error:#ff8f87;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-field{background:var(--bg-deep);padding:2rem;} .ds-pill{display:inline-flex;align-items:center;gap:.6em;padding:.7em 1.25em;border-radius:999px;font:700 .95rem/1 'Archivo',system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .35s var(--ease-out),background-color .2s,color .2s,box-shadow .35s var(--ease-out);} .ds-pill svg{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s var(--ease-out);} .ds-pill:focus-visible{outline:3px solid var(--accent);outline-offset:3px;} .ds-pill--ghost{border-color:currentColor;color:var(--white);} .ds-pill--ghost:hover{background:var(--ink);color:var(--bg-deep);} .ds-pill--ghost:active{background:var(--ink-soft);color:var(--bg-deep);}"
+    },
+    {
+      "name": "Hero Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Sticker chips stuck on the hero at slight angles.",
+      "html": "<div class=\"ds-field\"><span class=\"ds-chip\" style=\"rotate:5deg\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m8 7-5 5 5 5M16 7l5 5-5 5\"/></svg>Full stack developer</span> <span class=\"ds-chip ds-chip--open\" style=\"rotate:3deg\"><span class=\"ds-dot\"></span>Open to full-time roles</span></div>",
+      "css": ":host{--bg-deep:#060c1d;--paper:#0b1530;--bg-raised:#122148;--field:#0d1f4d;--lake:#10275a;--accent:#9fc0ff;--accent-strong:#cfdeff;--on-accent:#06102a;--white:#fff;--ink:#e8eef9;--ink-soft:#9fb2d3;--on-cobalt-soft:#b4c4e4;--rule:#22355f;--rule-strong:#3b5590;--error:#ff8f87;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-field{background:var(--bg-deep);padding:2rem;display:flex;gap:1rem;flex-wrap:wrap;} .ds-chip{display:inline-flex;align-items:center;gap:.55rem;padding:.6rem 1rem;border-radius:999px;background:var(--bg-raised);color:var(--ink);border:1px solid var(--rule-strong);font:700 .95rem/1.2 'Archivo',system-ui,sans-serif;white-space:nowrap;box-shadow:0 14px 30px -12px rgba(0,0,0,.5);} .ds-chip svg{width:1.1em;height:1.1em;fill:none;stroke:var(--accent);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;} .ds-chip--open{background:var(--accent);color:var(--on-accent);border-color:var(--accent);} .ds-dot{width:.6rem;height:.6rem;border-radius:50%;background:#16a34a;box-shadow:0 0 0 3px rgba(22,163,74,.25);}"
+    },
+    {
+      "name": "Tech Tags",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Outlined stack tags on the work field.",
+      "html": "<ul class=\"ds-tags\"><li>React</li><li>Redux</li><li>Firestore</li></ul>",
+      "css": ":host{--bg-deep:#060c1d;--paper:#0b1530;--bg-raised:#122148;--field:#0d1f4d;--lake:#10275a;--accent:#9fc0ff;--accent-strong:#cfdeff;--on-accent:#06102a;--white:#fff;--ink:#e8eef9;--ink-soft:#9fb2d3;--on-cobalt-soft:#b4c4e4;--rule:#22355f;--rule-strong:#3b5590;--error:#ff8f87;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-tags{background:var(--field);padding:2rem;margin:0;list-style:none;display:flex;gap:.5rem;flex-wrap:wrap;} .ds-tags li{font:600 .85rem/1.6 'Archivo',system-ui,sans-serif;padding:.35rem .8rem;border-radius:999px;border:1.5px solid var(--rule-strong);color:var(--ink);}"
+    },
+    {
+      "name": "Project Showcase",
+      "kind": "card",
+      "refersTo": "project-shot",
+      "description": "Mockup plate plus info column, flipping sides per project.",
+      "html": "<article class=\"ds-project\"><a class=\"ds-shot\" href=\"#\"><span class=\"ds-mock\"></span></a><div class=\"ds-info\"><h3>Taste.io Clone</h3><p>Find movies, rate them, and keep a watchlist.</p><a class=\"ds-visit\" href=\"#\">Visit</a></div></article>",
+      "css": ":host{--bg-deep:#060c1d;--paper:#0b1530;--bg-raised:#122148;--field:#0d1f4d;--lake:#10275a;--accent:#9fc0ff;--accent-strong:#cfdeff;--on-accent:#06102a;--white:#fff;--ink:#e8eef9;--ink-soft:#9fb2d3;--on-cobalt-soft:#b4c4e4;--rule:#22355f;--rule-strong:#3b5590;--error:#ff8f87;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-project{background:var(--field);color:var(--ink);padding:2.5rem;display:grid;grid-template-columns:7fr 5fr;gap:2rem;align-items:center;font-family:'Archivo',system-ui,sans-serif;} .ds-shot{display:grid;place-items:center;aspect-ratio:16/11;background:var(--bg-raised);border-radius:2px;padding:1.5rem;box-shadow:0 40px 80px -40px rgba(0,0,0,.7);transition:transform .6s var(--ease-out),box-shadow .6s var(--ease-out);} .ds-shot:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 50px 90px -40px rgba(0,0,0,.85);} .ds-shot:focus-visible{outline:3px solid var(--accent);outline-offset:3px;} .ds-mock{width:100%;aspect-ratio:16/10;background:#1b3470;} .ds-info{display:grid;gap:1.1rem;justify-items:start;} .ds-info h3{margin:0;font:400 clamp(2.5rem,5vw,4.5rem)/.95 'Anton','Arial Narrow',sans-serif;text-transform:uppercase;} .ds-info p{margin:0;color:var(--on-cobalt-soft);} .ds-visit{background:var(--accent);color:var(--on-accent);padding:.7em 1.25em;border-radius:999px;font-weight:700;text-decoration:none;} .ds-visit:hover{background:var(--accent-strong);} .ds-visit:focus-visible{outline:3px solid var(--accent);outline-offset:3px;} .ds-visit:active{background:var(--ink);}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-logo",
+      "description": "Solid nav state: monogram, wipe-underline links, accent Résumé pill.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-logo\" href=\"#\">GB</a><nav><a href=\"#\" aria-current=\"true\">Work</a><a href=\"#\">About</a><a href=\"#\">Contact</a></nav><a class=\"ds-cta\" href=\"#\">Résumé</a></header>",
+      "css": ":host{--bg-deep:#060c1d;--paper:#0b1530;--bg-raised:#122148;--field:#0d1f4d;--lake:#10275a;--accent:#9fc0ff;--accent-strong:#cfdeff;--on-accent:#06102a;--white:#fff;--ink:#e8eef9;--ink-soft:#9fb2d3;--on-cobalt-soft:#b4c4e4;--rule:#22355f;--rule-strong:#3b5590;--error:#ff8f87;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-nav{display:flex;align-items:center;gap:2rem;padding:.75rem 1.5rem;background:color-mix(in srgb,var(--bg-deep) 88%,transparent);backdrop-filter:blur(12px);color:var(--ink);box-shadow:0 1px 0 var(--rule);font-family:'Archivo',system-ui,sans-serif;} .ds-logo{font:400 1.6rem/1 'Anton','Arial Narrow',sans-serif;letter-spacing:.02em;border:2.5px solid currentColor;padding:.25rem .4rem .2rem;border-radius:6px;text-decoration:none;color:inherit;} .ds-nav nav{display:flex;gap:2rem;margin-left:auto;} .ds-nav nav a{font-weight:600;text-decoration:none;color:inherit;position:relative;padding-block:.25rem;} .ds-nav nav a::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease-out);} .ds-nav nav a:hover::after,.ds-nav nav a[aria-current=true]::after{transform:scaleX(1);transform-origin:left;} .ds-nav a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;} .ds-cta{background:var(--accent);color:var(--on-accent);padding:.7em 1.25em;border-radius:999px;font:700 .95rem/1 'Archivo',sans-serif;text-decoration:none;} .ds-cta:hover{background:var(--accent-strong);} .ds-cta:active{background:var(--ink);}"
+    },
+    {
+      "name": "Form Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Midnight field inside the night-deep form card on the lake field.",
+      "html": "<div class=\"ds-lake\"><form class=\"ds-form\"><label><span>Email</span><input type=\"email\" placeholder=\"you@company.com\"></label></form></div>",
+      "css": ":host{--bg-deep:#060c1d;--paper:#0b1530;--bg-raised:#122148;--field:#0d1f4d;--lake:#10275a;--accent:#9fc0ff;--accent-strong:#cfdeff;--on-accent:#06102a;--white:#fff;--ink:#e8eef9;--ink-soft:#9fb2d3;--on-cobalt-soft:#b4c4e4;--rule:#22355f;--rule-strong:#3b5590;--error:#ff8f87;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-lake{background:var(--lake);padding:2rem;} .ds-form{background:var(--bg-deep);border:1px solid var(--rule);border-radius:2px;padding:2rem;box-shadow:0 30px 60px -30px rgba(0,0,0,.4);font-family:'Archivo',system-ui,sans-serif;color:var(--ink);} .ds-form label{display:grid;gap:.4rem;font-weight:700;font-size:.9rem;} .ds-form input{font:inherit;font-weight:500;color:var(--ink);background:var(--paper);border:2px solid var(--rule);border-radius:12px;padding:.85rem 1rem;caret-color:var(--accent);transition:border-color .2s,background-color .2s;} .ds-form input:hover{border-color:var(--rule-strong);} .ds-form input:focus,.ds-form input:focus-visible{outline:none;border-color:var(--accent);background:var(--bg-raised);} .ds-form input:user-invalid{border-color:var(--error);}"
+    },
+    {
+      "name": "Placeholder",
+      "kind": "custom",
+      "description": "Content convention for facts still owed: bracketed, dashed underline; dashed block for paragraphs.",
+      "html": "<div class=\"ds-page\"><p>Based in <span class=\"ds-ph\">[City, State]</span>.</p><p class=\"ds-ph-block\">[One or two sentences on your current role.]</p></div>",
+      "css": ":host{--bg-deep:#060c1d;--paper:#0b1530;--bg-raised:#122148;--field:#0d1f4d;--lake:#10275a;--accent:#9fc0ff;--accent-strong:#cfdeff;--on-accent:#06102a;--white:#fff;--ink:#e8eef9;--ink-soft:#9fb2d3;--on-cobalt-soft:#b4c4e4;--rule:#22355f;--rule-strong:#3b5590;--error:#ff8f87;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-page{background:var(--paper);color:var(--ink);padding:2rem;font:400 1rem/1.6 'Archivo',system-ui,sans-serif;display:grid;gap:1rem;} .ds-page p{margin:0;} .ds-ph{text-decoration:underline dashed 1.5px;text-underline-offset:.25em;} .ds-ph-block{border:1.5px dashed var(--rule);border-radius:10px;padding:.9rem 1.1rem;color:var(--ink-soft);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Billboard After Dark",
+    "overview": "The site is a wall-sized poster seen at night: deep midnight-blue fields stepped in tone, one pale periwinkle light for anything you can press or should notice, and condensed all-caps letters big enough to read from across the room. The name owns the first viewport at roughly a fifth of the screen width per letter, split across the field (pale ink on the left, periwinkle on the right), with a light-bordered portrait tucked behind it and sticker-like chips stuck on at slight angles. Loudness comes from scale, tonal fields, and overprint, never from neon or glow.\n\nSections step through a family of navy depths rather than alternating loud and quiet colors: the night-deep hero (lit by one soft navy pool), the night-deep stack band, the midnight reading pages (about, experience), the field-navy work section, the lake-blue contact section, and the night-deep footer. Fields are for impact and showcase; the midnight pages are for reading, ruled with thin blue lines like a printed resume.\n\nThe world refuses two things by name: the dark-mode-with-glowing-neon \"hacker\" template, and the timid minimal grid with small type. It is dark, but it is ink on a night sky, not light emitted from a screen. Square-cornered frames, round pill actions, and hard tonal boundaries carry the personality.",
+    "keyCharacteristics": [
+      "Full-bleed navy fields in stepped depths; reading pages on midnight.",
+      "Anton condensed caps for every display line; Archivo for all reading text.",
+      "One pale periwinkle accent for actions, display titles, dates, and the second line of each split headline.",
+      "Photo and mockup frames are near-square (2px) and slightly rotated; actions and chips are full pills.",
+      "Soft, long, black drop shadows lift frames off the field; no hard offset shadows, no colored glow.",
+      "A fine periwinkle print-dot halftone on the hero field, fading out downward.",
+      "Unfinished resume content ships as bracketed text with a dashed underline, never as invented facts."
+    ],
+    "rules": [
+      {
+        "name": "The One Light Rule",
+        "body": "Periwinkle is the only hue that is not navy. It marks what can be pressed (pills, the availability chip, focus, selection) and what should be read first (display titles, the accented line of a split headline, dates, toolbox heads). No second accent color is ever introduced; status green lives only in the availability dot.",
+        "section": "colors"
+      },
+      {
+        "name": "The Field And Page Rule",
+        "body": "Showcase and impact sections sit on full-bleed field steps (night deep, field navy, lake); reading sections sit on midnight. Never put long-form reading copy on a showcase field without dropping it to Ink Mist and capping its measure.",
+        "section": "colors"
+      },
+      {
+        "name": "The Night Ink Rule",
+        "body": "Depth comes from tonal steps between navies and from black shadows, never from emitted light: no neon hues, no colored or glowing box-shadows. The hero's light pool is the one permitted gradient, low in contrast and navy in hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Anton speaks every display line in uppercase; Archivo speaks everything else in sentence case. Archivo never goes uppercase-tracked, and Anton never sets a paragraph.",
+        "section": "typography"
+      },
+      {
+        "name": "The Pinned Print Rule",
+        "body": "Anything that is a picture (portrait, mockup) is a near-square print with a long soft shadow and a slight rotation (portrait 4deg, -3deg on mobile; about photo 2deg; project plate -0.6deg on hover); interface elements stay unrotated except the hero chips.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do run showcase and impact sections as full-bleed navy fields (night deep #060c1d, field navy #0d1f4d, lake #10275a) and reading sections on midnight (#0b1530).",
+      "Do set every display line in Anton uppercase at weight 400 with tight leading (0.84 to 0.95).",
+      "Do make every primary action a periwinkle (#9fc0ff) pill (999px) with on-accent (#06102a) text.",
+      "Do frame pictures as near-square prints (2px radius) with a long soft black shadow and a slight rotation.",
+      "Do separate reading content with 2px Rule Strong (#3b5590) rules and 1px Rule (#22355f) hairlines.",
+      "Do mark missing facts as [bracketed] text with a dashed underline, or a dashed placeholder block.",
+      "Do keep motion on the shared ease-out curve (cubic-bezier(0.16, 1, 0.3, 1)) and stop it under reduced motion."
+    ],
+    "donts": [
+      "Don't use neon hues, colored glows, or glowing box-shadows; the world is ink on a night sky, not emitted light.",
+      "Don't introduce a second accent hue; periwinkle is the only light, and status green stays inside the availability dot.",
+      "Don't fall back to a timid minimal grid with small type; the display scale is the point.",
+      "Don't set paragraphs in Anton or set Archivo in tracked uppercase labels.",
+      "Don't round photo or mockup frames beyond 2px, or square off pills, chips, and tags.",
+      "Don't use hard offset (zero-blur) shadows.",
+      "Don't invent employers, titles, dates, or metrics to fill a placeholder."
+    ]
+  }
+}
